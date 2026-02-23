@@ -1,0 +1,70 @@
+﻿@model ApplicationVM
+
+<h2 class="mb-4 text-primary">Review Application</h2>
+
+<div class="card shadow-lg p-4 mb-5">
+
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <p><strong>Name:</strong> @Model.FullName</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong>Mobile:</strong> @Model.Mobile</p>
+        </div>
+        <div class="col-md-6">
+            <p><strong>Skill:</strong> @Model.SkillName</p>
+            <p><strong>Applied On:</strong> @Model.AppliedDate.ToString("dd-MMM-yyyy")</p>
+            <p>
+                <strong>Status:</strong>
+                <span class="badge
+                    @(Model.Status == "Approved" ? "bg-success" :
+                                            Model.Status == "Rejected" ? "bg-danger" : "bg-warning")">
+                    @Model.Status
+                </span>
+            </p>
+        </div>
+    </div>
+
+    <hr />
+
+    <div class="mb-4">
+        <a href="@Url.Content(Model.ResumePath)" target="_blank" class="btn btn-info">
+            <i class="bi bi-file-earmark-text"></i> View Resume
+        </a>
+    </div>
+
+    <div class="row">
+        <!-- Approve Form -->
+        <div class="col-md-6">
+            <form asp-action="ApproveCandidate" method="post">
+                <input type="hidden" name="applicationId" value="@Model.ApplicationId" />
+                <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+                <div class="mb-2">
+                    <label for="approveRemark" class="form-label">Approval Remark</label>
+                    <input type="text" name="remark" id="approveRemark" class="form-control" placeholder="Enter remark for approval" required />
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">
+                    <i class="bi bi-check-circle"></i> Approve Candidate
+                </button>
+            </form>
+        </div>
+
+        <!-- Reject Form -->
+        <div class="col-md-6">
+            <form asp-action="RejectCandidate" method="post">
+                <input type="hidden" name="applicationId" value="@Model.ApplicationId" />
+                <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+                <div class="mb-2">
+                    <label for="rejectRemark" class="form-label">Rejection Remark</label>
+                    <input type="text" name="remark" id="rejectRemark" class="form-control" placeholder="Enter remark for rejection" required />
+                </div>
+
+                <button type="submit" class="btn btn-danger w-100">
+                    <i class="bi bi-x-circle"></i> Reject Candidate
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,118 @@
+﻿@model List<PositionCountVM>
+
+@{
+    ViewData["Title"] = "HR Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    .dashboard-title {
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    .stat-card {
+        border-radius: 18px;
+        color: #fff;
+        padding: 25px;
+        position: relative;
+        overflow: hidden;
+        min-height: 150px;
+        transition: transform 0.3s ease;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .stat-card h6 {
+            text-transform: uppercase;
+            opacity: 0.85;
+            font-size: 14px;
+        }
+
+        .stat-card h2 {
+            font-size: 42px;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+
+    .stat-icon {
+        position: absolute;
+        right: 20px;
+        bottom: 15px;
+        font-size: 60px;
+        opacity: 0.2;
+    }
+
+    .bg-java {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .bg-dotnet {
+        background: linear-gradient(135deg, #43cea2, #185a9d);
+    }
+
+    .bg-python {
+        background: linear-gradient(135deg, #f7971e, #ffd200);
+    }
+
+    .bg-default {
+        background: linear-gradient(135deg, #232526, #414345);
+    }
+</style>
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="dashboard-title">HR Recruitment Dashboard</h3>
+        <span class="badge bg-dark p-2">Live Applications</span>
+    </div>
+
+    <div class="row g-4">
+
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var item in Model)
+            {
+                var cssClass = "bg-default";
+
+                if (item.SkillName.ToLower().Contains("java"))
+                    cssClass = "bg-java";
+                else if (item.SkillName.ToLower().Contains(".net"))
+                    cssClass = "bg-dotnet";
+                else if (item.SkillName.ToLower().Contains("python"))
+                    cssClass = "bg-python";
+
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <a asp-controller="HR"
+                       asp-action="ApplicationsReceived"
+                       asp-route-skill="@item.SkillName"
+                       style="text-decoration:none;">
+
+                        <div class="stat-card @cssClass shadow-lg">
+                            <h6>@item.SkillName</h6>
+                            <h2>@item.TotalCount</h2>
+                            <span>Applications Received</span>
+
+                            <div class="stat-icon">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+            }
+
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-warning text-center shadow-sm">
+                    No applications received yet
+                </div>
+            </div>
+        }
+
+    </div>
+</div>

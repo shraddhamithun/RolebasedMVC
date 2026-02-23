@@ -1,0 +1,35 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+   @model List<RoleBasedJwt3TierMVC.Models.PositionCountVM>
+
+@{
+    ViewData["Title"] = "HR Dashboard";
+}
+
+<h3 class="mb-4">Position Wise Applications</h3>
+
+<table class="table table-bordered text-center">
+    <thead class="table-dark">
+        <tr>
+            <th>Position</th>
+            <th>Total Applications</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    <a href="@Url.Action("ApplicationsReceived", "HR",
+                                              new { skill = item.SkillName })">
+                    @item.SkillName
+                </a>
+            </td>
+                <td class="fw-bold text-primary">@item.TotalCount</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+}

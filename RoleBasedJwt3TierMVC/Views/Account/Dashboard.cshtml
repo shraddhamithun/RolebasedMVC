@@ -1,0 +1,24 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model List<RoleBasedJwt3TierMVC.Models.SkillModel>
+
+@{
+    
+    ViewData["Title"] = "User Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<h2>Available Skills</h2>
+@foreach(var skill in Model)
+{
+    <div class="skill-card">
+        <h4>@skill.SkillName</h4>
+        <a class="btn btn-primary"
+           href="@Url.Action("ApplyResume", "Account", new { skillName = skill.SkillName })">
+            Apply Now
+        </a>
+    </div>
+}

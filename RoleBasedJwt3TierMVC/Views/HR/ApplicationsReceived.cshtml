@@ -1,0 +1,96 @@
+﻿@model List<ApplicationVM>
+
+<h2 class="mb-4">Applications Received</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Message"]
+    </div>
+}
+
+<table class="table table-bordered table-hover shadow">
+    <thead class="table-dark text-center">
+        <tr>
+            <th>Full Name</th>
+            <th>Contact Info</th>
+            <th>Applied On</th>
+            <th>Exam Score</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+
+        {
+
+            <tr>
+                <td>@item.FullName</td>
+
+                <td>
+                    📧 @item.Email <br />
+                    📞 @item.Mobile
+                </td>
+
+                <td>@item.AppliedDate.ToString("dd-MMM-yyyy")</td>
+
+                <!-- ✅ SCORE COLUMN -->
+                <td class="text-center">
+
+                    @if (!string.IsNullOrEmpty(item.Score) && item.Score != "Not Attempted")
+                    {
+                        <a asp-controller="HR"
+                           asp-action="ViewScoreDetail"
+                           asp-route-email="@item.Email"
+                           class="fw-bold text-primary">
+                            @item.Score
+                        </a>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Not Attempted</span>
+                    }
+
+            </td>
+
+            <!-- STATUS -->
+            <!-- STATUS -->
+            <td class="text-center">
+                <span class="badge
+        @(item.Status == "Selected" ? "bg-success" :
+                                item.Status == "Rejected" ? "bg-danger" :
+                                item.Status == "Applied" ? "bg-primary" :
+                                "bg-warning")">
+                        @item.Status
+                    </span>
+                </td>
+
+
+                <!-- ACTION BUTTONS -->
+                <td class="text-center">
+                    @{
+                        var returnUrl = Context.Request.Path + Context.Request.QueryString;
+                    }
+
+                    <a href="@Url.Action("ReviewApplication", "HR",
+                                               new { id = item.ApplicationId, returnUrl = returnUrl })"
+                   class="btn btn-sm btn-primary mb-1">
+                    Review
+                </a>
+
+                @if (item.Status == "Approved")
+                    {
+                        <a href="@Url.Action("ConductExamForm", "HR",
+                                                       new { id = item.ApplicationId, returnUrl = returnUrl })"
+                   class="btn btn-sm btn-success mb-1">
+                    Conduct Exam
+                </a>
+                      }
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,20 @@
+﻿@model IList<IList<object>>
+
+<h2>Exam Responses</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Education</th>
+        <th>Score</th>
+    </tr>
+
+    @foreach (var row in Model)
+    {
+        <tr>
+            <td>@row[2]</td>
+            <td>@row[3]</td>
+            <td>@row[1]</td>
+        </tr>
+    }
+</table>

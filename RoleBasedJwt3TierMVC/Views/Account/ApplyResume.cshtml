@@ -1,0 +1,105 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+
+@{
+    ViewData["Title"] = "Apply Resume";
+}
+
+@{
+    ViewData["Title"] = "Apply Resume";
+    var app = ViewBag.Application;   //  Controller  data
+}
+<h4>DEBUG: @(app == null ? "NULL" : "DATA FOUND")</h4>
+
+<h2>Apply for @ViewBag.SkillName</h2>
+
+@if (app != null)
+{
+    <!-- ALREADY APPLIED VIEW -->
+    <div class="alert alert-success mt-4">
+        <h5>You have already applied</h5>
+
+        <p>
+            <b>Position:</b> @app.SkillName <br />
+            <b>Applied On:</b> @app.AppliedDate
+        </p>
+
+        <a href="@app.ResumePath"
+           target="_blank"
+           class="btn btn-info">
+            View Resume
+        </a>
+
+        <a href="/Account/UserDashboard"
+           class="btn btn-secondary ms-2">
+            Back to Dashboard
+        </a>
+    </div>
+}
+else
+{
+    <!-- APPLY FORM -->
+    <form id="applyForm" enctype="multipart/form-data" class="mt-4">
+
+        <div class="mb-3">
+            <label>Upload Resume</label>
+            <input type="file"
+                   name="ResumeFile"
+                   id="ResumeFile"
+                   class="form-control"
+                   required />
+        </div>
+
+        <input type="hidden"
+               name="SkillName"
+               value="@ViewBag.SkillName" />
+
+        <button type="submit" class="btn btn-success">
+            Submit Application
+        </button>
+
+        <a href="/Account/UserDashboard"
+           class="btn btn-secondary ms-2">
+            Cancel
+        </a>
+    </form>
+}
+
+@section Scripts {
+    <script>
+        $("#applyForm").submit(function (e) {
+            e.preventDefault();
+
+            var file = $("#ResumeFile")[0].files[0];
+            if (!file) {
+                alert("Please select resume file");
+                return;
+            }
+
+            var formData = new FormData();
+            formData.append("ResumeFile", file);
+            formData.append("SkillName",
+                $("input[name='SkillName']").val());
+
+            $.ajax({
+                url: '/Account/Apply',
+                type: 'POST',
+                data: formData,
+                contentType: false,
+                processData: false,
+                success: function (res) {
+                    if (res.success) {
+                        alert("Applied successfully!");
+                        window.location.reload(); //  reload to show applied view
+                    } else {
+                        alert(res.message);
+                    }
+                },
+                error: function () {
+                    alert("Server error");
+                }
+            });
+        });
+    </script>
+}

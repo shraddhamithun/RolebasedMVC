@@ -1,0 +1,10 @@
+# Ignore build folders
+bin/
+obj/
+
+# Ignore secret file
+wwwroot/googlekey.json
+
+# Ignore user specific files
+*.user
+*.suo

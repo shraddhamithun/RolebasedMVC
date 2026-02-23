@@ -1,0 +1,78 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+
+@{
+    ViewData["Title"] = "Register";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container">
+    <div class="row justify-content-center align-items-center min-vh-100">
+        <div class="col-md-5">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-4">
+                    <h3 class="text-center mb-4 fw-bold text-primary">Create Your Account</h3>
+
+                    <form id="registerForm">
+
+                        
+
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="FullName" placeholder="Enter full name" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="Email" placeholder="Enter email" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" id="Password" placeholder="Create password" required />
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">Create new Account</button>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <small>Already have an account? <a href="/Account/Login">Login</a></small>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $("#registerForm").submit(function(e){
+            e.preventDefault();
+            var model = {
+                FullName: $("#FullName").val(),
+                Email: $("#Email").val(),
+                Password: $("#Password").val(),
+               // RoleId: parseInt($("#RoleId").val())
+            };
+            $.ajax({
+                url:'/Account/Register',
+                type:'POST',
+                contentType:'application/json',
+                data: JSON.stringify(model),
+                success:function(res){
+                    if(res.success){
+                        alert("Register Successful");
+                        window.location.href="/Account/Login";
+                    } else {
+                        alert(res.message);
+                    }
+                },
+                error:function(){ alert("Server error"); }
+            });
+        });
+    </script>
+}

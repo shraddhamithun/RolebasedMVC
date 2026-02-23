@@ -1,0 +1,1047 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\accountbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\accountbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\manager\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\manager\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\accountdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\accountdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\manager\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\manager\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\home\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\home\\managerdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\applicationbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\applicationbal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\applicationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\applicationvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\leaverequestvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\leaverequestvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\employee\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\employee\\leavehistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\employee\\leavehistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\employee\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\employee\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\applyleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\applicationdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\applicationdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\conductexamform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\conductexamform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\wwwroot\\googlekey.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\wwwroot\\googlekey.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\applicationsreceived.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\applicationsreceived.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\viewscoredetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\viewscoredetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\getexamresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\getexamresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Shraddha\\Downloads\\high-extension-487306-g8-e80a8f686c02.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\exambal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\exambal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\examdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\examdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\applyresume.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\applyresume.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\hr\\reviewapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\hr\\reviewapplication.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\home\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\home\\hrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\positioncountvmcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\positioncountvmcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\skillmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\skillmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\rolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\rolemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\roleauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\roleauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\skilldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\skilldal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\helpers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\helpers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\bal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\bal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\models.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\models.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\helpers\\helpers.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{57B68BDB-4AD1-72E6-BF38-FF4B9A787EA2}|Helpers\\Helpers.csproj|solutionrelative:helpers\\helpers.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\dal\\dal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\bal\\bal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{BDDC5FC0-7E32-2AA9-3B5E-8F8683565341}|BAL\\BAL.csproj|solutionrelative:bal\\bal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\rolebasedjwt3tiermvc\\views\\home\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B7CD1EB1-8589-D50B-744D-0DE7F4E89612}|RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj|solutionrelative:rolebasedjwt3tiermvc\\views\\home\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|c:\\users\\shraddha\\source\\repos\\rolebasedjwt3tiermvc\\models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{262C6A48-AE34-D77E-44A9-AF0CD30983F0}|Models\\Models.csproj|solutionrelative:models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountBAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\AccountBAL.cs",
+              "RelativeDocumentMoniker": "BAL\\AccountBAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\AccountBAL.cs",
+              "RelativeToolTip": "BAL\\AccountBAL.cs",
+              "ViewState": "AgIAAEQAAAAwMzMzMzMTwFMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:42:34.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAIAAADgmZmZmZklwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:29:29.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\AccountDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\AccountDAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\AccountDAL.cs",
+              "RelativeToolTip": "DAL\\AccountDAL.cs",
+              "ViewState": "AgIAAAQBAAAAAAAAAAAzwB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T18:39:53.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Program.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Program.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Program.cs",
+              "ViewState": "AgIAABsAAACANDMzMzMpwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:52:52.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Manager\\Home.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Manager\\Home.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Manager\\Home.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Manager\\Home.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T09:19:53.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABUAAAAANDMzMzMfwEYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T16:53:52.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Manager\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Manager\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Manager\\Dashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Manager\\Dashboard.cshtml",
+              "ViewState": "AgIAAE4AAACAzczMzMwgwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T09:42:28.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagerDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\ManagerDashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Home\\ManagerDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\ManagerDashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Home\\ManagerDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:23:13.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:19:38.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:43:39.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:08:16.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HRDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\HRDashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\HRDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\HRDashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\HRDashboard.cshtml",
+              "ViewState": "AgIAABIAAACAmZmZmZkywCcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T18:02:13.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:45:50.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABAAAACAMzMzMzMjwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T06:31:48.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationBAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\ApplicationBAL.cs",
+              "RelativeDocumentMoniker": "BAL\\ApplicationBAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\ApplicationBAL.cs",
+              "RelativeToolTip": "BAL\\ApplicationBAL.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:17:03.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LoginVM.cs",
+              "RelativeDocumentMoniker": "Models\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LoginVM.cs",
+              "RelativeToolTip": "Models\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T15:02:24.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HRController.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\HRController.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Controllers\\HRController.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\HRController.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Controllers\\HRController.cs",
+              "ViewState": "AgIAABoBAAAANzMzMzMzwBwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T17:55:25.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationVM.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\ApplicationVM.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationVM.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\ApplicationVM.cs",
+              "RelativeToolTip": "Models\\ApplicationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T17:59:47.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LeaveRequestVM.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LeaveRequestVM.cs",
+              "RelativeDocumentMoniker": "Models\\LeaveRequestVM.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LeaveRequestVM.cs",
+              "RelativeToolTip": "Models\\LeaveRequestVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T09:28:09.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "Models\\LeaveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T06:57:30.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LeaveHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\LeaveHistory.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Employee\\LeaveHistory.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\LeaveHistory.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Employee\\LeaveHistory.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowDgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T07:33:08.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Employee\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\Dashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Employee\\Dashboard.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAABYvR0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T06:33:44.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplyLeave.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Employee\\ApplyLeave.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T07:00:48.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplyLeave.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\ApplyLeave.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\ApplyLeave.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\ApplyLeave.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\ApplyLeave.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T06:40:41.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\ApplicationDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ApplicationDAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\ApplicationDAL.cs",
+              "RelativeToolTip": "DAL\\ApplicationDAL.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAYwLIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T18:37:43.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAABAMzMzMzMpwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T14:00:41.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\EmailService.cs",
+              "RelativeDocumentMoniker": "BAL\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\EmailService.cs",
+              "RelativeToolTip": "BAL\\EmailService.cs",
+              "ViewState": "AgIAACAAAACgmZmZmZkywEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:02:28.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConductExamForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ConductExamForm.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\ConductExamForm.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ConductExamForm.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\ConductExamForm.cshtml",
+              "ViewState": "AgIAACgAAAAAzMzMzMwQwBMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:44:10.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGAAAAAAMzMzMzMpwF8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T18:26:07.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ViewScoreDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ViewScoreDetail.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\ViewScoreDetail.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ViewScoreDetail.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\ViewScoreDetail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T09:30:04.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "googlekey.json",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\wwwroot\\googlekey.json",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\wwwroot\\googlekey.json",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\wwwroot\\googlekey.json",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\wwwroot\\googlekey.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T06:52:48.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationsReceived.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ApplicationsReceived.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\ApplicationsReceived.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ApplicationsReceived.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\ApplicationsReceived.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T18:30:25.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Models.csproj",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Models.csproj",
+              "RelativeDocumentMoniker": "Models\\Models.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Models.csproj",
+              "RelativeToolTip": "Models\\Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:42:31.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetExamResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\GetExamResults.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\GetExamResults.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\GetExamResults.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\GetExamResults.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T07:06:39.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ExamBAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\ExamBAL.cs",
+              "RelativeDocumentMoniker": "BAL\\ExamBAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\ExamBAL.cs",
+              "RelativeToolTip": "BAL\\ExamBAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:13:13.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "high-extension-487306-g8-e80a8f686c02.json",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\Downloads\\high-extension-487306-g8-e80a8f686c02.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\high-extension-487306-g8-e80a8f686c02.json",
+              "ToolTip": "C:\\Users\\Shraddha\\Downloads\\high-extension-487306-g8-e80a8f686c02.json",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\high-extension-487306-g8-e80a8f686c02.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-13T06:51:11.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ExamDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\ExamDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ExamDAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\ExamDAL.cs",
+              "RelativeToolTip": "DAL\\ExamDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:14:02.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Dashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T08:34:14.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Logout.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T09:54:16.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplyResume.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\ApplyResume.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\ApplyResume.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\ApplyResume.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\ApplyResume.cshtml",
+              "ViewState": "AgIAADkAAAAAMzMzMzMpwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T10:02:07.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReviewApplication.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ReviewApplication.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\HR\\ReviewApplication.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\HR\\ReviewApplication.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\HR\\ReviewApplication.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T06:08:26.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HrDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\HrDashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Home\\HrDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\HrDashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Home\\HrDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBPwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:24:02.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PositionCountVMcs.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\PositionCountVMcs.cs",
+              "RelativeDocumentMoniker": "Models\\PositionCountVMcs.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\PositionCountVMcs.cs",
+              "RelativeToolTip": "Models\\PositionCountVMcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T17:04:11.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SkillModel.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\SkillModel.cs",
+              "RelativeDocumentMoniker": "Models\\SkillModel.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\SkillModel.cs",
+              "RelativeToolTip": "Models\\SkillModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:51:04.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\UserDashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\UserDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\UserDashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\UserDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBPwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T08:55:18.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAACgAAADgzMzMzMwwwDoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:18:38.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "RoleModel.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\RoleModel.cs",
+              "RelativeDocumentMoniker": "Models\\RoleModel.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\RoleModel.cs",
+              "RelativeToolTip": "Models\\RoleModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T16:33:14.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RoleAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\RoleAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "Helpers\\RoleAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\RoleAuthorizeAttribute.cs",
+              "RelativeToolTip": "Helpers\\RoleAuthorizeAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:59:09.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RoleBasedJwt3TierMVC",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T11:15:45.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SkillDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\SkillDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\SkillDAL.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\SkillDAL.cs",
+              "RelativeToolTip": "DAL\\SkillDAL.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBfwBoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:59:56.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\RegisterVM.cs",
+              "RelativeToolTip": "Models\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T15:05:08.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "account.js",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\wwwroot\\js\\account.js",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\wwwroot\\js\\account.js",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\wwwroot\\js\\account.js",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\wwwroot\\js\\account.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-09T13:48:28.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "RoleBasedJwt3TierMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC.csproj",
+              "ViewState": "AgIAAA4AAAAAzczMzMwQwBsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T15:13:30.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\appsettings.json",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T14:01:22.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "BAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\BAL.csproj",
+              "RelativeDocumentMoniker": "BAL\\BAL.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\BAL.csproj",
+              "RelativeToolTip": "BAL\\BAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:21:51.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:42:20.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Helpers.csproj",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\Helpers.csproj",
+              "RelativeDocumentMoniker": "Helpers\\Helpers.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\Helpers.csproj",
+              "RelativeToolTip": "Helpers\\Helpers.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:10:19.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\DbHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\DbHelper.cs",
+              "RelativeToolTip": "Helpers\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:52:02.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Models",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Models.csproj",
+              "RelativeDocumentMoniker": "Models\\Models.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Models.csproj",
+              "RelativeToolTip": "Models\\Models.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:06:11.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Helpers",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\Helpers.csproj",
+              "RelativeDocumentMoniker": "Helpers\\Helpers.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Helpers\\Helpers.csproj",
+              "RelativeToolTip": "Helpers\\Helpers.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:06:02.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DAL",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:05:54.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "BAL",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\BAL.csproj",
+              "RelativeDocumentMoniker": "BAL\\BAL.csproj",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\BAL\\BAL.csproj",
+              "RelativeToolTip": "BAL\\BAL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T17:02:34.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UserDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\UserDashboard.cshtml",
+              "RelativeDocumentMoniker": "RoleBasedJwt3TierMVC\\Views\\Home\\UserDashboard.cshtml",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\RoleBasedJwt3TierMVC\\Views\\Home\\UserDashboard.cshtml",
+              "RelativeToolTip": "RoleBasedJwt3TierMVC\\Views\\Home\\UserDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-09T14:22:22.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Class1.cs",
+              "RelativeDocumentMoniker": "Models\\Class1.cs",
+              "ToolTip": "C:\\Users\\Shraddha\\source\\repos\\RoleBasedJwt3TierMVC\\Models\\Class1.cs",
+              "RelativeToolTip": "Models\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T15:01:30.243Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

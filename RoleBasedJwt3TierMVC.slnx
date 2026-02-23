@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BAL/BAL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Helpers/Helpers.csproj" />
+  <Project Path="Models/Models.csproj" />
+  <Project Path="RoleBasedJwt3TierMVC/RoleBasedJwt3TierMVC.csproj" />
+</Solution>

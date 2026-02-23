@@ -1,0 +1,89 @@
+﻿@model ApplicationVM
+
+@{
+    ViewData["Title"] = "Conduct Exam";
+}
+
+<div class="container-fluid bg-light min-vh-100 d-flex align-items-center">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9">
+
+                <div class="card border-0 shadow-lg rounded-4">
+
+                    <!-- Header -->
+                    <div class="card-header text-white rounded-top-4"
+                         style="background: linear-gradient(90deg,#1e3c72,#2a5298);">
+                        <h4 class="mb-0 fw-semibold">
+                            <i class="bi bi-clipboard-check me-2"></i>
+                            Conduct Technical Examination
+                        </h4>
+                    </div>
+
+                    <!-- Body -->
+                    <div class="card-body p-4">
+
+                        <form asp-action="SendExamLink" method="post">
+                            @Html.AntiForgeryToken()
+
+                            <input type="hidden" name="applicationId" value="@Model.ApplicationId" />
+                            <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+                            <!-- Candidate Info Section -->
+                            <h6 class="text-muted mb-3 fw-bold">Candidate Information</h6>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control bg-light border-0 shadow-sm"
+                                       value="@Model.FullName" readonly />
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">Email Address</label>
+                                <input type="text" class="form-control bg-light border-0 shadow-sm"
+                                       value="@Model.Email" readonly />
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold">Skill</label>
+                                <input type="text" class="form-control bg-light border-0 shadow-sm"
+                                       value="@Model.SkillName" readonly />
+                            </div>
+
+                            <hr />
+
+                            <!-- Exam Section -->
+                            <h6 class="text-muted mb-3 fw-bold mt-3">Exam Details</h6>
+
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold">Google Form Link</label>
+                                <input type="text" name="examLink"
+                                       class="form-control shadow-sm"
+                                       placeholder="Enter Google Form URL"
+                                       value="@ViewBag.GoogleFormLink" required />
+                            </div>
+
+                            <!-- Button -->
+                            <div class="d-grid">
+                                <button type="submit"
+                                        class="btn btn-primary btn-lg rounded-3 shadow-sm">
+                                    <i class="bi bi-send me-2"></i>
+                                    Send Exam Link
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <!-- Footer Note -->
+                <div class="text-center mt-3 text-muted small">
+                    HR Examination Portal © 2026
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
