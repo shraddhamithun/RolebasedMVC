@@ -2,6 +2,9 @@
 bin/
 obj/
 
+# Ignore Visual Studio folder
+.vs/
+
 # Ignore secret file
 wwwroot/googlekey.json
 
